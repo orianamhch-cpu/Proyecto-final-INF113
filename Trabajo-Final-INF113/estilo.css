@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #FFF5FA;
+    display: flex;
+}
+
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background: #FFD6E8;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 25px;
+    overflow-y: auto;
+    box-shadow: 3px 0 15px rgba(0, 0, 0, .08);
+}
+
+.sidebar h2 {
+    text-align: center;
+    color: #E75480;
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 14px;
+    margin-top: 12px;
+    background: #FF8FC7;
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;
+    font-weight: bold;
+    transition: .3s;
+    text-align: center;
+}
+
+.sidebar a:hover {
+    background: #F06292;
+    transform: translateY(-2px);
+}
+
+.contacto {
+    margin-top: 30px;
+    background: white;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+}
+
+.contacto h3 {
+    color: #E75480;
+    margin-bottom: 10px;
+}
+
+.contacto a {
+    margin-top: 10px;
+}
+
+
+.main {
+    margin-left: 280px;
+    width: calc(100% - 280px);
+    padding: 35px;
+}
+
+.contenido {
+    margin-left: 280px;
+    width: calc(100% - 280px);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+
+    align-items: flex-start;
+
+    padding: 40px;
+
+    overflow-y: auto;
+}
+
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #E75480;
+    font-size: 45px;
+}
+
+h2 {
+    color: #E75480;
+}
+
+
+.circulo {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: auto;
+    border: 8px solid #FFB6D9;
+    background: white;
+    box-shadow: 0 0 20px rgba(255, 143, 199, .4);
+}
+
+.circulo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.perfil,
+.bio-card {
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.perfil p,
+.bio-card p {
+    line-height: 1.8;
+    color: #555;
+}
+
+.titulo-horario {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.horario-container {
+    background: white;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+    overflow-x: auto;
+    margin-bottom: 40px;
+}
+
+.horario {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse;
+}
+
+.horario th {
+    background: #FF8FC7;
+    color: white;
+    padding: 15px;
+}
+
+.horario td {
+    border: 1px solid #FFD6E8;
+    padding: 12px;
+    text-align: center;
+    background: #FFF7FB;
+}
+
+.horario tr:nth-child(even) td {
+    background: #FFEAF4;
+}
+
+.horario td:first-child {
+    background: #FFDCEB;
+    font-weight: bold;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    color: #E75480;
+}
+
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 2px solid #FFD6E8;
+    border-radius: 12px;
+    font-size: 15px;
+}
+
+button {
+    background: #FF8FC7;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+button:hover {
+    background: #F06292;
+}
+
+
+footer {
+    margin-top: 50px;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+footer a {
+    color: #E75480;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+
+#resultado {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 15px;
+    background: #FFF0F7;
+}
+
+
+.estrella {
+    position: fixed;
+    font-size: 25px;
+    animation: subir 1s linear forwards;
+    pointer-events: none;
+}
+
+@keyframes subir {
+
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+}

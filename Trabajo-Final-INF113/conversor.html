@@ -1,0 +1,125 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Conversor de Bases</title>
+
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2>🌸 Oriana 🌸</h2>
+
+        <a href="index.html">🏠 Inicio</a>
+
+        <a href="conversor.html">🔄 Conversor</a>
+
+        <a href="csslab.html">🎨 CSS</a>
+
+        <a href="formulario.html">📝 Formulario</a>
+
+        <a href="clima.html">☀️ Clima</a>
+
+        <div class="contacto">
+
+            <h3>📞 Contacto</h3>
+
+            <a href="https://github.com/orianamhch-cpu" target="_blank">
+                🐙 GitHub
+            </a>
+
+            <a href="https://wa.me/59171214958" target="_blank">
+                💬 WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="contenido">
+
+        <div class="card" style="max-width:600px; width:100%;">
+
+            <h1> Conversor de Bases Numéricas</h1>
+
+            <p style="margin-top:15px; margin-bottom:25px; line-height:1.7;">
+
+                Esta herramienta permite convertir números entre diferentes
+                sistemas numéricos como binario, octal, decimal y hexadecimal.
+
+                Solo debes ingresar la base de origen, el número que deseas convertir
+                y la base destino.
+
+            </p>
+
+            <input id="origen" type="number" min="2" max="36" placeholder="Base de origen (Ejemplo: 10)">
+
+            <input id="numero" placeholder="Número a convertir">
+
+            <input id="destino" type="number" min="2" max="36" placeholder="Base destino (Ejemplo: 2)">
+
+            <button onclick="convertir()">
+
+                ✨ Calcular Conversión ✨
+
+            </button>
+
+            <div id="resultado" style="
+                margin-top:20px;
+                font-size:20px;
+                font-weight:bold;
+                text-align:center;
+                ">
+            </div>
+
+            <br>
+
+            <div style="
+                background:#FFF0F7;
+                padding:15px;
+                border-radius:15px;
+                margin-top:15px;
+            ">
+
+                Ejemplos:
+
+                <br><br>
+
+                • 1010 de base 2 a base 10
+
+                <br>
+
+                • 255 de base 10 a base 16
+
+                <br>
+
+                • FF de base 16 a base 10
+
+            </div>
+
+            <br>
+
+            <div style="font-size:25px; text-align:center;">
+
+                🌸 ✨ 💖 ✨ 🌸
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```

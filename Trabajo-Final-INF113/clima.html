@@ -1,0 +1,133 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Consulta Meteorológica</title>
+
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2>🌸 Oriana 🌸</h2>
+
+        <a href="index.html">🏠 Inicio</a>
+
+        <a href="conversor.html">🔄 Conversor</a>
+
+        <a href="csslab.html">🎨 CSS</a>
+
+        <a href="formulario.html">📝 Formulario</a>
+
+        <a href="clima.html">☀️ Clima</a>
+
+        <div class="contacto">
+
+            <h3>📞 Contacto</h3>
+
+            <a href="https://github.com/orianamhch-cpu" target="_blank">
+                🐙 GitHub
+            </a>
+
+            <a href="https://wa.me/59171214958" target="_blank">
+                💬 WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="contenido">
+
+        <div class="card" style="max-width:700px; width:100%;">
+
+            <h1>☀️ Consulta Meteorológica</h1>
+
+            <p style="margin-top:10px; margin-bottom:20px;">
+
+                Consulta el clima actual de cualquier ciudad del mundo usando OpenWeather.
+
+            </p>
+
+            <div style="font-size:50px; margin-bottom:15px;">
+                🌤️
+            </div>
+
+            <input id="ciudad" type="text" placeholder="Escribe una ciudad (Ej: La Paz)">
+
+            <button onclick="obtenerClima()">
+
+                ✨ Consultar Clima ✨
+
+            </button>
+
+            <br><br>
+
+            <div id="resultado">
+
+                <p>
+
+                    🌸 Aquí aparecerá la información meteorológica.
+
+                </p>
+
+            </div>
+
+            <br>
+
+            <div style="
+                background:#FFF0F7;
+                padding:15px;
+                border-radius:15px;
+            ">
+
+                Puedes consultar ciudades como:
+
+                <br><br>
+
+                • La Paz
+
+                <br>
+
+                • Cochabamba
+
+                <br>
+
+                • Santa Cruz
+
+                <br>
+
+                • Buenos Aires
+
+                <br>
+
+                • Madrid
+
+                <br>
+
+                • Tokio
+
+            </div>
+
+            <br>
+
+            <div style="font-size:28px; text-align:center;">
+                ☀️ 🌤️ 🌧️ ❄️ ⛅
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
